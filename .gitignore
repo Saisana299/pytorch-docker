@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.devcontainer/
+.vscode/
+.env
+datasets/
+models/*.pth
+logs/
+outputs/
+.DS_Store
+Thumbs.db

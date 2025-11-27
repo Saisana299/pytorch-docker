@@ -1,0 +1,21 @@
+# バージョン管理・設定系
+.git
+.vscode
+.devcontainer
+.env
+
+# Python/環境系
+.venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+
+# データ・モデル・ログ
+datasets/
+models/*.pth
+logs/
+outputs/
+
+# OS固有のゴミファイル
+.DS_Store
+Thumbs.db
